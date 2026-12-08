@@ -1,5 +1,6 @@
 import { PRICES, SCENTS, rm } from "@/lib/catalog";
 import { DEALER_CONTACT_HREF } from "@/lib/site";
+import { asset } from "@/lib/asset";
 
 export function Scents() {
   return (
@@ -22,9 +23,9 @@ export function Scents() {
 }
 
 const SHOTS = [
-  { src: "/images/bar-champagne-cafe.jpg", alt: "Hand holding a brushed champagne Nozé Bar at a marble café table, with a car key and espresso", caption: "Brushed champagne" },
-  { src: "/images/bar-grey-night.jpg", alt: "Smoked grey Nozé Bar on a sedan sun visor at night, city lights behind", caption: "Smoked grey" },
-  { src: "/images/bar-bone-golden-hour.jpg", alt: "Bone enamel Nozé Bar on an SUV sun visor at golden hour", caption: "Bone enamel" },
+  { src: asset("/images/bar-champagne-cafe.jpg"), alt: "Hand holding a brushed champagne Nozé Bar at a marble café table, with a car key and espresso", caption: "Brushed champagne" },
+  { src: asset("/images/bar-grey-night.jpg"), alt: "Smoked grey Nozé Bar on a sedan sun visor at night, city lights behind", caption: "Smoked grey" },
+  { src: asset("/images/bar-bone-golden-hour.jpg"), alt: "Bone enamel Nozé Bar on an SUV sun visor at golden hour", caption: "Bone enamel" },
 ];
 
 export function Gallery() {
@@ -54,7 +55,7 @@ export function Business() {
     <section id="business" className="business">
       <div className="wrap">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/handover-kit-unboxing.jpg" alt="Nozé sleeve box with a sage band, half open on a quilted leather car seat, with the Bar on top" loading="lazy" />
+        <img src={asset("/images/handover-kit-unboxing.jpg")} alt="Nozé sleeve box with a sage band, half open on a quilted leather car seat, with the Bar on top" loading="lazy" />
         <div className="copy">
           <h2>Handover gifts for car dealers</h2>
           <p className="lede" style={{ maxWidth: 560 }}>

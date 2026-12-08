@@ -1,3 +1,5 @@
+import { asset } from "./asset";
+
 // Single source of truth for products and prices.
 // Prices are in RM. RM19 subscriber refill confirmed by Davy (2026-12-08); other prices as approved in the brand proposal.
 
@@ -27,7 +29,7 @@ export const FINISHES: Finish[] = [
     name: "Brushed champagne",
     swatch: "linear-gradient(135deg, #E3CDA6, #A88B5C)",
     stage: "#EFE7D8",
-    photo: "/images/bar-champagne-visor.jpg",
+    photo: asset("/images/bar-champagne-visor.jpg"),
     photoAlt: "Brushed champagne Nozé Bar clipped to the sun visor of a luxury MPV",
   },
   {
@@ -35,7 +37,7 @@ export const FINISHES: Finish[] = [
     name: "Smoked grey",
     swatch: "linear-gradient(135deg, #8A8A87, #3E3E3C)",
     stage: "#E3E1DC",
-    photo: "/images/bar-grey-night.jpg",
+    photo: asset("/images/bar-grey-night.jpg"),
     photoAlt: "Smoked grey Nozé Bar on a sedan sun visor at night, Kuala Lumpur lights behind",
   },
   {
@@ -43,7 +45,7 @@ export const FINISHES: Finish[] = [
     name: "Bone enamel",
     swatch: "linear-gradient(135deg, #FFFDF8, #D8D0C1)",
     stage: "#ECE6DB",
-    photo: "/images/bar-bone-golden-hour.jpg",
+    photo: asset("/images/bar-bone-golden-hour.jpg"),
     photoAlt: "Bone enamel Nozé Bar on an SUV sun visor at golden hour",
   },
 ];
