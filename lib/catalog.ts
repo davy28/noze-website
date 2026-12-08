@@ -1,5 +1,5 @@
 // Single source of truth for products and prices.
-// Prices are in RM and are drafts until Davy confirms them (RM19 subscriber refill is still pending).
+// Prices are in RM. RM19 subscriber refill confirmed by Davy (2026-12-08); other prices as approved in the brand proposal.
 
 export type FinishId = "champagne" | "grey" | "bone";
 export type ScentId = "tea" | "vetiver" | "neroli" | "oud";
